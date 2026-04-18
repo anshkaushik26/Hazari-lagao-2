@@ -984,3 +984,5 @@ function buildApp() {
 
 /* ─── Boot ───────────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', buildApp);
+
+
